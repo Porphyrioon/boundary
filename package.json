@@ -8,7 +8,7 @@
     "boundary": "dist/index.js"
   },
   "scripts": {
-    "build": "tsc",
+    "build": "tsc && node -e \"require('fs').cpSync('src/instructions','dist/instructions',{recursive:true})\"",
     "dev": "tsc --watch",
     "start": "node dist/index.js",
     "test": "vitest run",
