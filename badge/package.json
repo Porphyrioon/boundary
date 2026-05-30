@@ -1,0 +1,25 @@
+{
+  "name": "badge",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker badge endpoint for Boundary.",
+  "type": "module",
+  "private": true,
+  "main": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "dev": "wrangler dev --local",
+    "deploy": "wrangler deploy"
+  },
+  "keywords": [
+    "boundary",
+    "cloudflare-worker",
+    "badge"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260530.1",
+    "typescript": "^6.0.3",
+    "wrangler": "^4.95.0"
+  }
+}

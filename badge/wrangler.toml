@@ -1,0 +1,11 @@
+name = "boundary-badge"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+# routes = [
+#   { pattern = "boundary.dev/badge.svg", custom_domain = true }
+# ]
+
+[[kv_namespaces]]
+binding = "BADGE_HITS"
+id = ""
