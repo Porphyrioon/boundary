@@ -4,3 +4,6 @@ dist/
 *.log
 .env
 .env.local
+
+# runtime state — do not commit
+.边界.lock

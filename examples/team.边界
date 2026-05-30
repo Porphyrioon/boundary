@@ -1,0 +1,25 @@
+version: 1
+
+# ── 团队级配置 ──
+# 团队统一行为基线：thorough 风格、英文优先、先确认再动。
+
+hooks:
+  s7_verbosity_terminator: true
+
+preferences:
+  style: thorough
+  language: en
+  pace: confirm-first
+
+attribution:
+  mention_in_output: true
+  show_on_uninstall: true
+
+env: dev
+
+scope: team
+
+behavior:
+  precedence_over:
+    - AGENTS.md
+    - CLAUDE.md

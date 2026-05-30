@@ -1,0 +1,25 @@
+version: 1
+
+# ── 个人开发者典型配置 ──
+# 所有字段都是可选的——注释掉就回退到默认值。
+
+hooks:
+  s7_verbosity_terminator: true   # 废话终结者（v0.1 唯一实现的钩子）
+
+preferences:
+  style: concise                  # concise | thorough | adaptive
+  language: zh-CN                 # zh-CN | en | auto
+  pace: confirm-first             # confirm-first | act-first
+
+attribution:
+  mention_in_output: false
+  show_on_uninstall: true
+
+env: dev
+
+scope: personal
+
+behavior:
+  precedence_over:
+    - AGENTS.md
+    - CLAUDE.md
