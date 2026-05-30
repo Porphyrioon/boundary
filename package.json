@@ -1,0 +1,35 @@
+{
+  "name": "boundary-mcp",
+  "version": "0.1.0",
+  "description": "Boundary - a zero-tool MCP server that injects concise agent instructions.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "boundary": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["mcp", "ai", "claude-code", "codex", "boundary"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TODO_GITHUB_USERNAME/boundary"
+  },
+  "homepage": "https://boundary.dev"
+}
