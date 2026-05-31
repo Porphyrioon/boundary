@@ -9,6 +9,9 @@ import type { BoundaryConfig } from "./schema.js";
 export const DEFAULT_CONFIG: BoundaryConfig = {
   version: 1 as const,
   hooks: {
+    s1_install_advisor: true,
+    s3_sensitive_info_guard: true,
+    s4_git_guardian: true,
     s7_verbosity_terminator: true,
   },
   preferences: {

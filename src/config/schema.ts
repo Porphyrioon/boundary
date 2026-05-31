@@ -1,17 +1,13 @@
 import { z } from "zod";
 
 // ── Hooks ──────────────────────────────────────────────────────────
-// v0.1 only validates s7_verbosity_terminator.
-// Future hooks are accepted via passthrough() but not schema-enforced.
-//
-// 计划中（命名最终化前不会落地）：
-//   s1_install_advisor
-//   s3_sensitive_info_guard
-//   s4_git_guardian
-// S2 / S5 / S6 待设计阶段命名
+// Active hooks are schema-enforced; future hooks are accepted via passthrough().
 // ────────────────────────────────────────────────────────────────────
 export const HooksSchema = z
   .object({
+    s1_install_advisor: z.boolean().default(true),
+    s3_sensitive_info_guard: z.boolean().default(true),
+    s4_git_guardian: z.boolean().default(true),
     s7_verbosity_terminator: z.boolean().default(true),
   })
   .passthrough();
